@@ -1,7 +1,7 @@
 local SEA_URLS = {
-    [2753915549] = "link-script-sea1",
-    [4442272183] = "link-script-sea2",
-    [7449423635] = "link-script-sea3",
+    [2753915549] = "loadstring(game:HttpGet("link-script-sea1"))()",
+    [4442272183] = "loadstring(game:HttpGet("link-script-sea1"))()",
+    [7449423635] = "loadstring(game:HttpGet("link-script-sea1"))()",
 }
 
 local currentSea = nil
