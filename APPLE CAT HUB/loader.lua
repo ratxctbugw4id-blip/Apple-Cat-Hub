@@ -1,6 +1,6 @@
 local SEA_URLS = {
     [2753915549] = "loadstring(game:HttpGet("https://raw.githubusercontent.com/ratxctbugw4id-blip/Apple-Cat-Hub/refs/heads/main/APPLE%20CAT%20HUB/sea1.lua"))()",
-    [4442272183] = "loadstring(game:HttpGet("link-script-sea1"))()",
+    [4442272183] = "loadstring(game:HttpGet("https://raw.githubusercontent.com/ratxctbugw4id-blip/Apple-Cat-Hub/refs/heads/main/APPLE%20CAT%20HUB/sea2.lua"))()",
     [7449423635] = "loadstring(game:HttpGet("link-script-sea1"))()",
 }
 
