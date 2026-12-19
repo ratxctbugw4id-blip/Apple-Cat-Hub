@@ -6,13 +6,9 @@ local SEA_URLS = {
 
 local currentSea = nil
 
-local function isPlaceholder(url)
-    return url == "link-script-sea1" or url == "link-script-sea2" or url == "link-script-sea3"
-end
-
 local function loadSea(url)
-    if not url or isPlaceholder(url) then
-        warn("[Apple Cat Hub] URL belum diisi: " .. tostring(url))
+    if not url then
+        warn("[Apple Cat Hub] URL belum diisi")
         return
     end
     local ok, err = pcall(function()
